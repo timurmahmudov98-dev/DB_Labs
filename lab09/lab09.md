@@ -58,11 +58,11 @@ VALUES (4, 'Bells and Horns');
 ```
 **2.** Добавление двух товаров с программным определением ID новой категории:
 ```SQL
-DECLARE @CategoryID INT = SCOPE_IDENTITY();
-
-INSERT INTO SalesLT.Product (Name, ProductNumber, StandardCost, ListPrice, ProductCategoryID, SellStartDate)
-VALUES ('Bicycle Bell', 'BB-RING', 2.47, 4.99, @CategoryID, GETDATE()),
-       ('Bicycle Horn', 'BB-PARP', 1.29, 3.75, @CategoryID, GETDATE());
+INSERT INTO SalesLT.Product
+    (Name, ProductNumber, StandardCost, ListPrice, ProductCategoryID, SellStartDate)
+VALUES
+    ('Bicycle Bell', 'BB-RING', 2.47, 4.99, SCOPE_IDENTITY(), GETDATE()),
+    ('Bicycle Horn', 'BB-PARP', 1.29, 3.75, SCOPE_IDENTITY(), GETDATE());
 ```
 **3.** Проверка одним запросом к двум таблицам **SalesLT.Product** и **SalesLT.ProductCategory**:
 ```SQL
