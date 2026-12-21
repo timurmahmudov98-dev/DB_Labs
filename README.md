@@ -17,8 +17,8 @@
 В рамках работ изучаются основы реляционных баз данных, язык SQL и его диалекты, создание и выполнение SQL-запросов, работа с таблицами и связями между ними, а также получение и обработка данных.
 
 ## Используемые технологии
-Microsoft SQL Server 2019 
-SQL / Transact-SQL (T-SQL)
-Visual Studio Code
-Microsoft Server Management Studio
-Git / GitHub
+Microsoft SQL Server 2019; 
+SQL / Transact-SQL (T-SQL);
+Visual Studio Code;
+Microsoft Server Management Studio;
+Git / GitHub;
