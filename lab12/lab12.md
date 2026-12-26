@@ -31,8 +31,7 @@ WHERE TABLE_SCHEMA = @Schema
   AND DATA_TYPE IN (N''char'', N''nchar'', N''varchar'',
                     N''nvarchar'', N''text'', N''ntext'')
 ORDER BY ORDINAL_POSITION;';
-
--- Имена схемы и таблицы передаются как параметры
+-- sp_executesql выполняет SQL-запрос из строки и позволяет передавать в него параметры
 EXECUTE sys.sp_executesql
     @Sql,
     N'@Schema sysname, @Table sysname',
