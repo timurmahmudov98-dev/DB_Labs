@@ -59,12 +59,12 @@ ROLLBACK TRANSACTION;
 ```SQL
 SELECT dbo.fn_CalculatePremium(4000, 1.44);
 ```
+
 ## Проверка процедур
 
 ### добавление клиента
 ```SQL
-USE OSAGO;
-GO
+
 
 BEGIN TRANSACTION;
 
